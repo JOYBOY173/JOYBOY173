@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi there, I'm Joshua 👋
 
-<!--
-**JOYBOY173/JOYBOY173** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
 
-Here are some ideas to get you started:
+🎓 Anatomy Undergraduate at the University of Benin
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Aspiring Full-Stack Web Developer
+
+🌱 Currently learning React and modern web development
+
+🤖 Interested in Artificial Intelligence and Software Engineering
+
+🌍 Open to Remote Opportunities
+
+
+## 🛠 Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- Express.js
+- MongoDB
+- Git
+- GitHub
+
+
+## 📚 Currently Working On
+
+- 🚀 Project Ascension
+- Building my developer portfolio
+- Learning React
+- Creating real-world full-stack projects
+
+
+## 🎯 2026 Goals
+
+- Build 6 production-ready projects
+- Master React
+- Become a Full-Stack Developer
+- Get my first remote developer job
+- Contribute to open source
+
+
+## 📫 Connect With Me
+
+LinkedIn:
+www.linkedin.com/in/joshua-olushina-85b58135a
